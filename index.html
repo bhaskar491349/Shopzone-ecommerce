@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopZone.in — Online Shopping for Electronics, Fashion & Home</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Pure CSS Cart Drawer Toggle -->
+  <input type="checkbox" id="cart-toggle" class="hidden-control">
+  <label for="cart-toggle" class="cart-overlay" aria-label="Close Cart"></label>
+
+  <!-- Slide-out Cart Drawer -->
+  <aside class="cart-drawer">
+    <div class="cart-header">
+      <h2><i class="fa-solid fa-cart-shopping"></i> Shopping Cart (2)</h2>
+      <label for="cart-toggle" class="close-cart" title="Close">&times;</label>
+    </div>
+
+    <div class="cart-items">
+      <div class="cart-item">
+        <img src="https://placehold.co/80x80/f3f4f6/131921?text=Headphones" alt="Wireless Headphones">
+        <div class="cart-item-info">
+          <h4>Noise-Cancelling Wireless Headphones</h4>
+          <p class="stock-status">In stock</p>
+          <p class="cart-price">₹2,499</p>
+          <span class="qty-badge">Qty: 1</span>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="https://placehold.co/80x80/f3f4f6/131921?text=Smartwatch" alt="Smartwatch">
+        <div class="cart-item-info">
+          <h4>ProFit AMOLED Smartwatch</h4>
+          <p class="stock-status">In stock</p>
+          <p class="cart-price">₹1,999</p>
+          <span class="qty-badge">Qty: 1</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal (2 items):</span>
+        <strong>₹4,498</strong>
+      </div>
+      <a href="#checkout" class="btn-checkout">Proceed to Buy</a>
+    </div>
+  </aside>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="site-header">
+    <div class="navbar">
+      <!-- Brand Logo -->
+      <a href="#top" class="nav-logo nav-hover">
+        <span class="logo-text">Shop<span>Zone</span><small>.in</small></span>
+      </a>
+
+      <!-- Delivery Location -->
+      <div class="nav-address nav-hover">
+        <i class="fa-solid fa-location-dot"></i>
+        <div>
+          <span class="nav-line-1">Deliver to</span>
+          <span class="nav-line-2">India</span>
+        </div>
+      </div>
+
+      <!-- Search Bar -->
+      <form class="nav-search" action="#deals">
+        <select class="search-select" aria-label="Search category">
+          <option>All</option>
+          <option>Electronics</option>
+          <option>Fashion</option>
+          <option>Home & Kitchen</option>
+          <option>Books</option>
+        </select>
+        <input type="text" class="search-input" placeholder="Search ShopZone.in for laptops, headphones, shoes...">
+        <button type="submit" class="search-btn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <!-- Account -->
+      <a href="#footer" class="nav-account nav-hover">
+        <span class="nav-line-1">Hello, Sign in</span>
+        <span class="nav-line-2">Account &amp; Lists <i class="fa-solid fa-caret-down"></i></span>
+      </a>
+
+      <!-- Returns & Orders -->
+      <a href="#deals" class="nav-orders nav-hover">
+        <span class="nav-line-1">Returns</span>
+        <span class="nav-line-2">&amp; Orders</span>
+      </a>
+
+      <!-- Cart Trigger -->
+      <label for="cart-toggle" class="nav-cart nav-hover">
+        <div class="cart-icon-wrap">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count">2</span>
+        </div>
+        <span class="nav-line-2">Cart</span>
+      </label>
+    </div>
+
+    <!-- Secondary Navigation Bar -->
+    <nav class="sub-nav" aria-label="Secondary navigation">
+      <a href="#categories" class="nav-hover sub-nav-all">
+        <i class="fa-solid fa-bars"></i> All
+      </a>
+      <a href="#deals" class="nav-hover">Today's Deals</a>
+      <a href="#categories" class="nav-hover">Electronics</a>
+      <a href="#categories" class="nav-hover">Mobiles</a>
+      <a href="#categories" class="nav-hover">Fashion</a>
+      <a href="#categories" class="nav-hover">Home &amp; Kitchen</a>
+      <a href="#footer" class="nav-hover">Customer Service</a>
+      <span class="sub-nav-promo">Great Festival Deals — Up to 60% Off</span>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <span class="hero-tag">LIMITED TIME EVENT</span>
+        <h1>Upgrade Your Everyday Tech &amp; Style</h1>
+        <p>Free fast delivery, no-cost EMI, and exclusive deals across top brands.</p>
+        <a href="#deals" class="btn-primary">Explore Today's Deals</a>
+      </div>
+
+      <div class="hero-notice">
+        <p>
+          You are on <strong>ShopZone.in</strong>. Browse top-rated products with fast delivery across India.
+          <a href="#deals">See trending offers</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Category Showcase Grid (Amazon 4-Card Layout) -->
+    <section class="category-section" id="categories">
+      <div class="category-grid">
+
+        <article class="category-card">
+          <h2>Up to 55% off | Electronics</h2>
+          <div class="cat-quad-grid">
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/e8eef5/131921?text=Laptops" alt="Laptops">
+              <span>Laptops</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/e8eef5/131921?text=Audio" alt="Headphones">
+              <span>Headphones</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/e8eef5/131921?text=Watches" alt="Smartwatches">
+              <span>Smartwatches</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/e8eef5/131921?text=Tablets" alt="Tablets">
+              <span>Tablets</span>
+            </a>
+          </div>
+          <a href="#deals" class="card-link">See all offers</a>
+        </article>
+
+        <article class="category-card">
+          <h2>Revamp Your Home in Style</h2>
+          <div class="cat-quad-grid">
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f5efe6/232f3e?text=Lighting" alt="Lighting">
+              <span>Desk Lamps</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f5efe6/232f3e?text=Kitchen" alt="Kitchen">
+              <span>Appliances</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f5efe6/232f3e?text=Storage" alt="Storage">
+              <span>Organizers</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f5efe6/232f3e?text=Decor" alt="Decor">
+              <span>Home Decor</span>
+            </a>
+          </div>
+          <a href="#deals" class="card-link">Explore all</a>
+        </article>
+
+        <article class="category-card">
+          <h2>Styles for Men &amp; Women</h2>
+          <div class="cat-quad-grid">
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f3e8ee/232f3e?text=Footwear" alt="Footwear">
+              <span>Running Shoes</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f3e8ee/232f3e?text=Bags" alt="Backpacks">
+              <span>Backpacks</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f3e8ee/232f3e?text=Jackets" alt="Jackets">
+              <span>Winter Wear</span>
+            </a>
+            <a href="#deals" class="cat-mini">
+              <img src="https://placehold.co/200x150/f3e8ee/232f3e?text=Casuals" alt="T-Shirts">
+              <span>T-Shirts</span>
+            </a>
+          </div>
+          <a href="#deals" class="card-link">Shop fashion</a>
+        </article>
+
+        <article class="category-card">
+          <h2>Gaming &amp; Desk Setups</h2>
+          <div class="cat-single-img">
+            <img src="https://placehold.co/400x310/1b263b/febd69?text=Gaming+Gear+%26+Keyboards" alt="Gaming Setup">
+          </div>
+          <a href="#deals" class="card-link">Shop gaming accessories</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Featured Products Section with Pure CSS Category Filter -->
+    <section class="products-section" id="deals">
+      <!-- Pure CSS Filter Radios -->
+      <input type="radio" name="product-filter" id="filter-all" class="hidden-control" checked>
+      <input type="radio" name="product-filter" id="filter-electronics" class="hidden-control">
+      <input type="radio" name="product-filter" id="filter-fashion" class="hidden-control">
+      <input type="radio" name="product-filter" id="filter-home" class="hidden-control">
+
+      <div class="section-header">
+        <h2>Today's Top Deals</h2>
+        <div class="filter-bar">
+          <label for="filter-all">All Products</label>
+          <label for="filter-electronics">Electronics</label>
+          <label for="filter-fashion">Fashion</label>
+          <label for="filter-home">Home &amp; Kitchen</label>
+        </div>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Product 1 -->
+        <article class="product-card electronics">
+          <span class="deal-badge">40% OFF</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=Wireless+Headphones" alt="Wireless Headphones">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">SonicPro ANC Wireless Over-Ear Headphones (50Hr Battery)</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>(4,218)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹2,499</span>
+              <del class="mrp">₹4,199</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery Tomorrow</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card electronics">
+          <span class="deal-badge">Limited Deal</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=Mechanical+Keyboard" alt="Mechanical Keyboard">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">KeyForge RGB Mechanical Gaming Keyboard (Blue Switches)</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span>(1,890)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹2,899</span>
+              <del class="mrp">₹4,499</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card fashion">
+          <span class="deal-badge">35% OFF</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=Running+Shoes" alt="Running Shoes">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">StrideMax Lightweight Breathable Running Shoes for Men</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>(3,104)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹1,649</span>
+              <del class="mrp">₹2,599</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card home">
+          <span class="deal-badge">25% OFF</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=LED+Desk+Lamp" alt="LED Desk Lamp">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">LumiStudy Adjustable LED Desk Lamp with 3 Color Modes</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <span>(982)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹899</span>
+              <del class="mrp">₹1,199</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card electronics">
+          <span class="deal-badge">50% OFF</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=AMOLED+Smartwatch" alt="AMOLED Smartwatch">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">ProFit Pulse 1.43" AMOLED Bluetooth Calling Smartwatch</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span>(6,412)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹1,999</span>
+              <del class="mrp">₹3,999</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery Tomorrow</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card fashion">
+          <span class="deal-badge">Best Seller</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=Laptop+Backpack" alt="Laptop Backpack">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">UrbanPack 32L Water-Resistant 15.6" Laptop Backpack</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>(5,120)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹1,199</span>
+              <del class="mrp">₹2,199</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card home">
+          <span class="deal-badge">30% OFF</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=Electric+Kettle" alt="Electric Kettle">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">BrewFast 1.5L Stainless Steel Electric Kettle (Auto Shut-Off)</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <span>(8,340)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹749</span>
+              <del class="mrp">₹1,099</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card home">
+          <span class="deal-badge">20% OFF</span>
+          <div class="product-img-box">
+            <img src="https://placehold.co/320x240/f7f8f8/131921?text=Coffee+Maker" alt="Coffee Maker">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">AromaCraft 4-Cup Drip Coffee Maker with Reusable Filter</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span>(1,455)</span>
+            </div>
+            <div class="price-row">
+              <span class="price">₹1,599</span>
+              <del class="mrp">₹1,999</del>
+            </div>
+            <p class="delivery-tag"><i class="fa-solid fa-check"></i> FREE Delivery</p>
+            <label for="cart-toggle" class="btn-cart">Add to Cart</label>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Promotional Sign-in Banner -->
+    <section class="signin-strip">
+      <p>See personalized recommendations</p>
+      <a href="#top" class="btn-signin">Sign in</a>
+      <small>New customer? <a href="#top">Start here.</a></small>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer" id="footer">
+    <a href="#top" class="back-to-top">Back to top</a>
+
+    <div class="footer-links">
+      <div class="footer-col">
+        <h3>Get to Know Us</h3>
+        <ul>
+          <li><a href="#top">About ShopZone</a></li>
+          <li><a href="#top">Careers</a></li>
+          <li><a href="#top">Press Releases</a></li>
+          <li><a href="#top">ShopZone Science</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Connect with Us</h3>
+        <ul>
+          <li><a href="#top">Facebook</a></li>
+          <li><a href="#top">Twitter / X</a></li>
+          <li><a href="#top">Instagram</a></li>
+          <li><a href="#top">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Make Money with Us</h3>
+        <ul>
+          <li><a href="#top">Sell on ShopZone</a></li>
+          <li><a href="#top">Become an Affiliate</a></li>
+          <li><a href="#top">Advertise Your Products</a></li>
+          <li><a href="#top">Supply to ShopZone</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Let Us Help You</h3>
+        <ul>
+          <li><a href="#top">Your Account</a></li>
+          <li><a href="#top">Returns Centre</a></li>
+          <li><a href="#top">100% Purchase Protection</a></li>
+          <li><a href="#top">Help &amp; Support</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="logo-text">Shop<span>Zone</span><small>.in</small></div>
+      <p>&copy; 2026 ShopZone.in — HTML &amp; CSS E-Commerce Web Design Project</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+bhaskar cse5 2026b01010136
